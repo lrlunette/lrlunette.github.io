@@ -3,20 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LR Lunette</title>
+<title>LR Lunette | Casablanca</title>
 <style>
-body{font-family:Arial,sans-serif;text-align:center;margin:0;background:#111;color:white}
-.hero{padding:80px 20px}
-h1{font-size:48px;margin:0}
-p{font-size:20px;color:#ddd}
-a{display:inline-block;margin-top:25px;background:#e63946;color:white;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#0a0a0a;color:#fff}
+header{position:fixed;top:0;width:100%;padding:22px;text-align:center;background:rgba(0,0,0,.85);letter-spacing:6px;font-size:22px;z-index:10}
+header span{color:#c9a45c}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 60px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=1600') center/cover}
+.hero p{letter-spacing:5px;color:#c9a45c;font-size:13px}
+.hero h1{font-size:64px;font-weight:normal;margin:20px 0}
+.hero h2{font-family:Arial,sans-serif;font-weight:normal;font-size:18px;color:#ddd;max-width:560px;line-height:1.7}
+.btn{display:inline-block;margin-top:35px;padding:16px 42px;border:1px solid #c9a45c;color:#fff;text-decoration:none;letter-spacing:3px;font-family:Arial,sans-serif;font-size:13px}
+.btn:hover{background:#c9a45c;color:#000}
+.section{padding:80px 20px;text-align:center}
+.section h3{font-size:38px;font-weight:normal;letter-spacing:3px}
+.line{width:60px;height:1px;background:#c9a45c;margin:25px auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;max-width:1050px;margin:auto}
+.card{background:#141414;padding-bottom:25px}
+.card img{width:100%;height:280px;object-fit:cover}
+.card h4{font-size:22px;font-weight:normal;margin:22px 0 8px}
+.card p{font-family:Arial,sans-serif;color:#aaa;font-size:14px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;max-width:950px;margin:auto;font-family:Arial,sans-serif}
+.services div{border:1px solid #333;padding:35px 20px}
+.services b{color:#c9a45c;display:block;margin-bottom:12px;letter-spacing:2px}
+footer{padding:60px 20px;text-align:center;border-top:1px solid #222;font-family:Arial,sans-serif;color:#999;line-height:2}
+footer a{color:#c9a45c;text-decoration:none}
 </style>
 </head>
 <body>
-<div class="hero">
-<h1>LR Lunette</h1>
-<p>Lunettes optiques et solaires à Casablanca</p>
-<a href="https://instagram.com/lrlunette">Voir sur Instagram</a>
+<header>LR <span>LUNETTE</span></header>
+
+<section class="hero">
+<p>CASABLANCA</p>
+<h1>L'élégance<br>du regard</h1>
+<h2>Lunettes optiques et solaires sélectionnées avec soin, pour un style qui vous ressemble.</h2>
+<a class="btn" href="https://instagram.com/lrlunette">DÉCOUVRIR</a>
+</section>
+
+<section class="section">
+<h3>Nos Collections</h3>
+<div class="line"></div>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=900"><h4>Solaires</h4><p>Protection et caractère</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?w=900"><h4>Optiques</h4><p>Précision et confort</p></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1577803645773-f9f94cde8e05?w=900"><h4>Nouveautés</h4><p>Les derniers modèles</p></div>
 </div>
+</section>
+
+<section class="section">
+<h3>Nos Services</h3>
+<div class="line"></div>
+<div class="services">
+<div><b>CONSEIL</b>Choix de monture selon votre visage</div>
+<div><b>VERRES</b>Verres optiques de qualité</div>
+<div><b>AJUSTAGE</b>Réglage et entretien de vos lunettes</div>
+</div>
+</section>
+
+<footer>
+LR LUNETTE<br>
+Casablanca, Maroc<br>
+<a href="https://instagram.com/lrlunette">@lrlunette sur Instagram</a>
+</footer>
 </body>
 </html>
